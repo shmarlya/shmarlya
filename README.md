@@ -2,7 +2,7 @@
 
 Senior AI Product Engineer · Full-stack TypeScript · Warsaw, Poland
 
-I build products on large language models end to end, from prompt pipelines and evals to the UI people actually use. Before that, 9+ years shipping web apps with TypeScript, React, Angular and Node.js, most recently on DealCloud, an enterprise CRM used by 1.7k+ financial firms.
+I build products on large language models end to end, from prompt pipelines and evals to the UI people actually use. Before that, 9+ years shipping web apps with TypeScript, React, Angular and Node.js.
 
 #### What I'm building
 
